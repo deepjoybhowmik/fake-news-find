@@ -1,0 +1,8 @@
+{
+  "name": "VeriFact Quantum Apex",
+  "description": "A 2026-era Digital Forensic Intelligence platform for verifying media authenticity, tracking digital chain of custody, and agentic tribunal logic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
